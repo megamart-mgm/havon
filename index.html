@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HAVON Realty Limited | Architectural Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary": "#000613",
+                    "inverse-surface": "#303030",
+                    "primary-container": "#001f3f",
+                    "surface-variant": "#e4e2e1",
+                    "secondary-fixed": "#ffe088",
+                    "secondary": "#735c00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-container": "#f0eded",
+                    "on-background": "#1b1c1c",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#858687",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "surface-tint": "#476083",
+                    "outline": "#74777f",
+                    "inverse-primary": "#afc8f0",
+                    "surface-dim": "#dcd9d9",
+                    "on-surface-variant": "#43474e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#6f88ad",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "surface-container-low": "#f6f3f2",
+                    "tertiary-fixed": "#e2e2e2",
+                    "tertiary": "#050606",
+                    "on-secondary-container": "#745c00",
+                    "on-surface": "#1b1c1c",
+                    "primary-fixed-dim": "#afc8f0",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#d4e3ff",
+                    "tertiary-container": "#1d1f1f",
+                    "surface": "#fbf9f8",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f3f0f0",
+                    "on-primary-fixed": "#001c3a",
+                    "surface-container-high": "#eae8e7",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "outline-variant": "#c4c6cf",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary-container": "#fed65b",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-bright": "#fbf9f8",
+                    "error": "#ba1a1a",
+                    "background": "#fbf9f8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "32px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "section-padding": "80px",
+                    "section-padding-desktop": "120px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "caption": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["30px", {"lineHeight": "38px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["26px", {"lineHeight": "34px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glass-dark {
+            background: rgba(0, 6, 19, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .property-card:hover .property-image {
+            transform: scale(1.05);
+        }
+        .mobile-menu-open {
+            overflow: hidden;
+        }
+        #mobile-nav {
+            transition: transform 0.3s ease-in-out;
+        }
+        .scroll-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scroll-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/60 backdrop-blur-xl transition-all duration-300">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-md w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-sm">
+<button aria-label="Open Menu" class="flex items-center justify-center p-2 -ml-2" id="menu-btn">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="menu">menu</span>
+</button>
+<span class="font-display-lg text-headline-md tracking-tighter text-secondary-container">HAVON</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-label-md text-secondary-container border-b-2 border-secondary-container pb-1" href="#">Home</a>
+<a class="font-label-md text-primary hover:text-secondary-container transition-colors" href="#">Collections</a>
+<a class="font-label-md text-primary hover:text-secondary-container transition-colors" href="#">Advisory</a>
+<a class="font-label-md text-primary hover:text-secondary-container transition-colors" href="#">Concierge</a>
+<a class="font-label-md text-primary hover:text-secondary-container transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-none font-label-md hover:bg-primary-container transition-all">ENQUIRE</button>
+</div>
+</nav>
+<!-- Mobile Navigation Overlay -->
+<div class="fixed inset-0 bg-primary z-[60] flex flex-col p-margin-mobile translate-x-[-100%]" id="mobile-nav">
+<div class="flex justify-between items-center mb-12">
+<span class="font-display-lg text-headline-md tracking-tighter text-secondary-fixed">HAVON</span>
+<button class="p-2 text-white" id="close-btn">
+<span class="material-symbols-outlined text-3xl" data-icon="close">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-8">
+<a class="font-display-lg text-headline-lg text-white" href="#">Home</a>
+<a class="font-display-lg text-headline-lg text-white/70" href="#">Collections</a>
+<a class="font-display-lg text-headline-lg text-white/70" href="#">Advisory</a>
+<a class="font-display-lg text-headline-lg text-white/70" href="#">Concierge</a>
+<a class="font-display-lg text-headline-lg text-white/70" href="#">Contact</a>
+</div>
+<div class="mt-auto pb-10">
+<button class="w-full bg-secondary-container text-primary py-4 font-label-md tracking-widest uppercase">Enquire Now</button>
+<div class="flex gap-6 mt-8 justify-center">
+<span class="material-symbols-outlined text-white/50" data-icon="share">share</span>
+<span class="material-symbols-outlined text-white/50" data-icon="alternate_email">alternate_email</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10000ms]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDJ5HTlGo9DuCM9ohsrA3YDdBCDwLraxVu7xk_4ZOYAPDxxMJq26e-gOqYloDFkFD6OnAy0RIFOmxd-Ee1-Dj6Hak0nRkrLqNytjGsrvEsSUUwUxcAPfc_Vom3fKZSYXcl0zlhJ46g9wYmKqPjAWRfHFHSHF5dLozB9hZ4WCCOj3Xz8_Zcbc-8j3Uz4FH5K0S2cU-1TBpLbCibWQ-PKLbaM_MbfNVtLBlg3a80qLPBgiJVfCP9Oaaw')"></div>
+<div class="absolute inset-0 bg-primary/40"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile max-w-4xl flex flex-col items-center">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 md:mb-stack-lg leading-tight">Find Your Dream Property with Havon</h1>
+<p class="font-body-md md:font-body-lg text-white/90 mb-8 md:mb-stack-lg max-w-2xl mx-auto">Discover an exclusive collection of architectural masterpieces and luxury estates curated for the global elite.</p>
+<div class="flex flex-col md:flex-row gap-4 md:gap-gutter w-full md:w-auto">
+<button class="bg-secondary-container text-primary font-label-md px-10 py-4 hover:bg-secondary-fixed transition-all uppercase tracking-widest text-sm md:text-base">View Properties</button>
+<button class="border border-white text-white font-label-md px-10 py-4 hover:bg-white hover:text-primary transition-all uppercase tracking-widest text-sm md:text-base">Contact Us</button>
+</div>
+</div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="keyboard_double_arrow_down">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-padding md:py-section-padding-desktop px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-12 md:mb-20">
+<span class="font-label-md text-secondary uppercase tracking-[0.3em] text-xs md:text-sm">Excellence Defined</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mt-3 md:mt-4">Why Choose Havon</h2>
+</div>
+<!-- Mobile Swipeable Grid / Carousel -->
+<div class="flex md:grid md:grid-cols-3 gap-6 md:gap-gutter overflow-x-auto md:overflow-x-visible pb-8 md:pb-0 scroll-hide -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0 snap-x snap-mandatory">
+<!-- Card 1 -->
+<div class="glass p-8 md:p-10 border border-white/40 shadow-sm flex-shrink-0 w-[85%] md:w-auto snap-center">
+<span class="material-symbols-outlined text-secondary text-4xl md:text-5xl mb-6 block" data-icon="verified_user">verified_user</span>
+<h3 class="font-headline-md text-primary mb-3 md:mb-4 text-xl md:text-2xl">Trusted Experts</h3>
+<p class="font-body-md text-on-surface-variant text-sm md:text-base">Our advisors possess deep market knowledge and a commitment to transparency.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass p-8 md:p-10 border border-white/40 shadow-sm flex-shrink-0 w-[85%] md:w-auto snap-center">
+<span class="material-symbols-outlined text-secondary text-4xl md:text-5xl mb-6 block" data-icon="location_on">location_on</span>
+<h3 class="font-headline-md text-primary mb-3 md:mb-4 text-xl md:text-2xl">Prime Locations</h3>
+<p class="font-body-md text-on-surface-variant text-sm md:text-base">We curate properties in the world's most sought-after postcodes for lasting value.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass p-8 md:p-10 border border-white/40 shadow-sm flex-shrink-0 w-[85%] md:w-auto snap-center">
+<span class="material-symbols-outlined text-secondary text-4xl md:text-5xl mb-6 block" data-icon="architecture">architecture</span>
+<h3 class="font-headline-md text-primary mb-3 md:mb-4 text-xl md:text-2xl">Design Integrity</h3>
+<p class="font-body-md text-on-surface-variant text-sm md:text-base">Every listing is selected for its unique design language and superior build quality.</p>
+</div>
+<!-- Card 4 (Desktop only or visible on scroll) -->
+<div class="glass p-8 md:p-10 border border-white/40 shadow-sm flex-shrink-0 w-[85%] md:w-auto snap-center">
+<span class="material-symbols-outlined text-secondary text-4xl md:text-5xl mb-6 block" data-icon="concierge">concierge</span>
+<h3 class="font-headline-md text-primary mb-3 md:mb-4 text-xl md:text-2xl">White-Glove Service</h3>
+<p class="font-body-md text-on-surface-variant text-sm md:text-base">From initial viewing to final closing, our team handles every detail of your journey.</p>
+</div>
+<!-- Card 5 -->
+<div class="glass p-8 md:p-10 border border-white/40 shadow-sm flex-shrink-0 w-[85%] md:w-auto snap-center">
+<span class="material-symbols-outlined text-secondary text-4xl md:text-5xl mb-6 block" data-icon="analytics">Market Insights</span>
+<h3 class="font-headline-md text-primary mb-3 md:mb-4 text-xl md:text-2xl">Intelligence</h3>
+<p class="font-body-md text-on-surface-variant text-sm md:text-base">Access exclusive data-driven insights and off-market opportunities early.</p>
+</div>
+<!-- Card 6 -->
+<div class="glass p-8 md:p-10 border border-white/40 shadow-sm flex-shrink-0 w-[85%] md:w-auto snap-center">
+<span class="material-symbols-outlined text-secondary text-4xl md:text-5xl mb-6 block" data-icon="handshake">handshake</span>
+<h3 class="font-headline-md text-primary mb-3 md:mb-4 text-xl md:text-2xl">Partnership</h3>
+<p class="font-body-md text-on-surface-variant text-sm md:text-base">We believe in building lasting relationships that extend far beyond a transaction.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Properties -->
+<section class="py-section-padding md:py-section-padding-desktop px-margin-mobile md:px-margin-desktop bg-white">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-16 gap-4">
+<div>
+<span class="font-label-md text-secondary uppercase tracking-[0.3em] text-xs md:text-sm">The Collection</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mt-2 md:mt-4">Featured Properties</h2>
+</div>
+<a class="font-label-md text-primary border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-all text-xs md:text-sm" href="#">EXPLORE FULL PORTFOLIO</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+<!-- Property 1 -->
+<div class="property-card relative overflow-hidden group">
+<div class="aspect-[4/5] md:aspect-[4/5] overflow-hidden">
+<img alt="Skyline Penthouse" class="property-image w-full h-full object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaMyhlLPqnKeLoo6wePlSmcRmm4jcgJboIEGX180NbgWpece2JZuTGwdAl8izMgjgu5v2-8Y8ZceiP1-hEbKFqvArgn3Nhhb3bTIQeH4kbZT_NoejJ2zDgZQVVtzg-M9HRw1KLddNCx-7T4_fKdSj5kHfUaH857S5MYcqkdzahJ6HqhfqNU7NByHF5q1Rew5iOOkX4Bu7_vFWshn7lF6u75ThRknBgFSOdzFosMfNKC2utDl3jpi8"/>
+</div>
+<div class="absolute top-4 left-4 glass px-3 py-1 text-primary font-label-md text-[10px] md:text-xs">EXCLUSIVE</div>
+<div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 translate-y-2 md:translate-y-12 group-hover:translate-y-0 transition-transform duration-500 bg-gradient-to-t from-primary/95 via-primary/60 to-transparent">
+<div class="text-white">
+<p class="font-label-md text-secondary-fixed mb-1 uppercase tracking-widest text-[10px] md:text-xs">Skyline Penthouse</p>
+<h4 class="font-headline-md mb-2 text-lg md:text-2xl">The Heights, Midtown</h4>
+<p class="font-body-md mb-4 md:mb-6 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-sm md:text-base">$12,500,000</p>
+<button class="w-full border border-white/30 py-3 font-label-md hover:bg-white hover:text-primary transition-all text-xs">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+<!-- Property 2 -->
+<div class="property-card relative overflow-hidden group">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Heritage Estate" class="property-image w-full h-full object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGEGG6DM4HGlnK0yzfFMHVW56o8JcRKmA_WHMJuMPZQvzO3Dm8fcsAc3WDV9gDEWSK6fA5PkpbC8k5hu1UtNzQEr-HBkA_hHcq68XLDNdTRn5Wn1vSvAfUZJpsgQvwGYzQhlPxhCY9hs30mf9WXiBYsTbAhi9NFv3AVp3pC-lVghN-Q8tt1MH6RGYwIVt2JL2pjW073fi0Xeko410D4dZG117CgD4vEosNwmYg1K4dJg6nJ7fRygc"/>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 translate-y-2 md:translate-y-12 group-hover:translate-y-0 transition-transform duration-500 bg-gradient-to-t from-primary/95 via-primary/60 to-transparent">
+<div class="text-white">
+<p class="font-label-md text-secondary-fixed mb-1 uppercase tracking-widest text-[10px] md:text-xs">Heritage Estate</p>
+<h4 class="font-headline-md mb-2 text-lg md:text-2xl">Golden Valley</h4>
+<p class="font-body-md mb-4 md:mb-6 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-sm md:text-base">$8,900,000</p>
+<button class="w-full border border-white/30 py-3 font-label-md hover:bg-white hover:text-primary transition-all text-xs">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+<!-- Property 3 -->
+<div class="property-card relative overflow-hidden group">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Glass Pavilion" class="property-image w-full h-full object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi-WVIEocZS8FWcnxSO-fknwxJAkxD01CfKJOVzI8Vn22YKN8pEyNhAUUS3grLlNx6ntYpoNCYv6PU92SXIY9hDnTpfAFrgbg-hp2Elri16PmuZ6x80T8UfCS0VKqPfY4QF5qT1fdCBJ91PNSc57vuJ2dwop8m3ZTftufONYoMqtHqgX9apGGu1HdhH6hQXfDRWx4Ce_HTPhzoSreXOZMzFNMe-yoNXgl8P3VoWNrxesa_9G1Vvh8"/>
+</div>
+<div class="absolute top-4 left-4 glass px-3 py-1 text-primary font-label-md text-[10px] md:text-xs">NEW LISTING</div>
+<div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 translate-y-2 md:translate-y-12 group-hover:translate-y-0 transition-transform duration-500 bg-gradient-to-t from-primary/95 via-primary/60 to-transparent">
+<div class="text-white">
+<p class="font-label-md text-secondary-fixed mb-1 uppercase tracking-widest text-[10px] md:text-xs">Glass Pavilion</p>
+<h4 class="font-headline-md mb-2 text-lg md:text-2xl">Corporate Heights</h4>
+<p class="font-body-md mb-4 md:mb-6 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-sm md:text-base">$24,000,000</p>
+<button class="w-full border border-white/30 py-3 font-label-md hover:bg-white hover:text-primary transition-all text-xs">VIEW DETAILS</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Services -->
+<section class="py-section-padding md:py-section-padding-desktop px-margin-mobile md:px-margin-desktop bg-primary text-white">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-20 items-center">
+<div class="order-2 lg:order-1">
+<span class="font-label-md text-secondary-fixed uppercase tracking-[0.3em] text-xs md:text-sm">Bespoke Solutions</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mt-3 md:mt-4 mb-6 md:mb-10">Our Exclusive Services</h2>
+<p class="font-body-md md:font-body-lg text-white/70 mb-8 md:mb-12">We provide a comprehensive ecosystem for luxury real estate acquisition and advisory, tailored to global investors.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-stack-lg">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-2xl" data-icon="house">house</span>
+<div>
+<h4 class="font-label-md mb-1 text-sm md:text-base">Residential Sales</h4>
+<p class="font-caption text-white/50 text-[11px] md:text-xs">Curated residential acquisition.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-2xl" data-icon="business">business</span>
+<div>
+<h4 class="font-label-md mb-1 text-sm md:text-base">Commercial Portfolios</h4>
+<p class="font-caption text-white/50 text-[11px] md:text-xs">Strategic asset management.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-2xl" data-icon="real_estate_agent">real_estate_agent</span>
+<div>
+<h4 class="font-label-md mb-1 text-sm md:text-base">Buyer Advocacy</h4>
+<p class="font-caption text-white/50 text-[11px] md:text-xs">Dedicated expert representation.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed text-2xl" data-icon="finance">finance</span>
+<div>
+<h4 class="font-label-md mb-1 text-sm md:text-base">Investment Advisory</h4>
+<p class="font-caption text-white/50 text-[11px] md:text-xs">Data-driven market analysis.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative order-1 lg:order-2">
+<img alt="Meeting Room" class="w-full h-[300px] md:h-[600px] object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7s9KG4FizlvDpJMbNtfWdg16gHR1cXRqofpkhX5A3ZbFNkQeU1lFs8nDwF-fjtKqvcotOPb-OJFMTC_7lHCLfdGfWY_6lioGwOzV2Olr4VLsWwE-EEeQ1R7yQ4vX1Q8xZRGJRpQetMW0oSZJ2ZYdrWImT-J1o1CgxNiKnCG0IrXDYRKqF0IUPEG76naLbT7kbgG9vYCO2gpeD0OlX7LgLf2qa_FkkyKcXb2kqemuV4O97wn4TIj8"/>
+<div class="absolute -bottom-6 -left-6 md:-bottom-10 md:-left-10 glass-dark p-6 md:p-10">
+<p class="font-display-lg text-headline-md md:text-headline-lg text-secondary-fixed">25+</p>
+<p class="font-label-md text-white/70 uppercase text-[10px] md:text-xs">Years of Heritage</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Counter -->
+<section class="py-16 md:py-24 bg-surface-container">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-y-10 md:gap-gutter text-center">
+<div>
+<p class="font-display-lg text-headline-md md:text-headline-lg text-primary mb-1">500+</p>
+<p class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px] md:text-xs">Properties Sold</p>
+</div>
+<div>
+<p class="font-display-lg text-headline-md md:text-headline-lg text-primary mb-1">$4.2B</p>
+<p class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px] md:text-xs">Total Volume</p>
+</div>
+<div>
+<p class="font-display-lg text-headline-md md:text-headline-lg text-primary mb-1">12</p>
+<p class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px] md:text-xs">Global Offices</p>
+</div>
+<div>
+<p class="font-display-lg text-headline-md md:text-headline-lg text-primary mb-1">98%</p>
+<p class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px] md:text-xs">Client Trust</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="py-section-padding md:py-section-padding-desktop px-margin-mobile md:px-margin-desktop bg-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<img alt="Luxury Background" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaMyhlLPqnKeLoo6wePlSmcRmm4jcgJboIEGX180NbgWpece2JZuTGwdAl8izMgjgu5v2-8Y8ZceiP1-hEbKFqvArgn3Nhhb3bTIQeH4kbZT_NoejJ2zDgZQVVtzg-M9HRw1KLddNCx-7T4_fKdSj5kHfUaH857S5MYcqkdzahJ6HqhfqNU7NByHF5q1Rew5iOOkX4Bu7_vFWshn7lF6u75ThRknBgFSOdzFosMfNKC2utDl3jpi8"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white mb-6 md:mb-stack-lg">Ready to Find Your Dream Home?</h2>
+<p class="font-body-md md:font-body-lg text-white/70 mb-10 md:mb-12 max-w-2xl mx-auto">Join our private network for exclusive investment opportunities before they reach the market.</p>
+<form class="flex flex-col md:flex-row gap-4 justify-center items-center">
+<input class="bg-white/10 border border-white/20 text-white font-label-md px-6 py-4 w-full md:w-80 focus:outline-none focus:border-secondary-fixed transition-all placeholder:text-white/40 text-sm" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="bg-secondary-container text-primary font-label-md px-10 py-4 w-full md:w-auto hover:bg-secondary-fixed transition-all uppercase tracking-widest text-sm">Subscribe Now</button>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary pt-16 md:pt-section-padding-desktop pb-10">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-stack-lg border-b border-white/10 pb-12 md:pb-20">
+<div class="col-span-1">
+<span class="font-display-lg text-headline-md md:text-headline-lg text-secondary-fixed mb-6 block">HAVON</span>
+<p class="font-body-md text-surface-variant/70 text-sm">Redefining luxury real estate through architectural excellence and bespoke service.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 md:grid-cols-1 md:gap-stack-lg col-span-1 md:col-span-2">
+<div>
+<h5 class="font-label-md text-secondary-fixed mb-6 uppercase tracking-widest text-xs">Collections</h5>
+<ul class="space-y-3">
+<li><a class="font-body-md text-surface-variant/70 hover:text-secondary-fixed transition-colors text-sm" href="#">Residential</a></li>
+<li><a class="font-body-md text-surface-variant/70 hover:text-secondary-fixed transition-colors text-sm" href="#">Coastal</a></li>
+<li><a class="font-body-md text-surface-variant/70 hover:text-secondary-fixed transition-colors text-sm" href="#">Penthouses</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-secondary-fixed mb-6 uppercase tracking-widest text-xs">Company</h5>
+<ul class="space-y-3">
+<li><a class="font-body-md text-surface-variant/70 hover:text-secondary-fixed transition-colors text-sm" href="#">About Us</a></li>
+<li><a class="font-body-md text-surface-variant/70 hover:text-secondary-fixed transition-colors text-sm" href="#">Contact</a></li>
+<li><a class="font-body-md text-surface-variant/70 hover:text-secondary-fixed transition-colors text-sm" href="#">Concierge</a></li>
+</ul>
+</div>
+</div>
+<div>
+<h5 class="font-label-md text-secondary-fixed mb-6 uppercase tracking-widest text-xs">Contact</h5>
+<p class="font-body-md text-surface-variant/70 mb-2 text-sm">12 Berkeley Square, London</p>
+<p class="font-body-md text-surface-variant/70 mb-2 text-sm">+44 (0) 20 7123 4567</p>
+<p class="font-body-md text-surface-variant/70 text-sm">enquiries@havonrealty.com</p>
+</div>
+</div>
+<div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+<p class="font-caption text-surface-variant/50 text-[10px]">© 2024 Havon Realty Limited.</p>
+<div class="flex gap-6">
+<a class="font-caption text-surface-variant/50 hover:text-secondary-fixed transition-colors text-[10px]" href="#">Privacy</a>
+<a class="font-caption text-surface-variant/50 hover:text-secondary-fixed transition-colors text-[10px]" href="#">Terms</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        menuBtn.addEventListener('click', () => {
+            mobileNav.style.transform = 'translateX(0)';
+            document.body.classList.add('mobile-menu-open');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            mobileNav.style.transform = 'translateX(-100%)';
+            document.body.classList.remove('mobile-menu-open');
+        });
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Simplified reveal animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.glass, .property-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body></html>
